@@ -1,0 +1,8 @@
+{
+  "name": "logging-middleware",
+  "version": "1.0.0",
+  "description": "Reusable logging middleware that ships structured logs to the evaluation log API",
+  "main": "src/index.js",
+  "license": "UNLICENSED",
+  "private": true
+}

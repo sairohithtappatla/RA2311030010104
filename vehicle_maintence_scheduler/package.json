@@ -1,0 +1,14 @@
+{
+  "name": "vehicle-maintenance-scheduler",
+  "version": "1.0.0",
+  "description": "0/1 Knapsack-based daily vehicle maintenance scheduler",
+  "main": "src/app.js",
+  "scripts": {
+    "start": "node --env-file=.env src/app.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  },
+  "license": "UNLICENSED",
+  "private": true
+}

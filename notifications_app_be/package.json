@@ -1,0 +1,13 @@
+{
+  "name": "notifications-microservice",
+  "version": "1.0.0",
+  "description": "Campus notifications microservice - Stage 6 priority inbox runner",
+  "main": "src/priorityInbox.run.js",
+  "scripts": {
+    "start": "node --env-file=.env src/priorityInbox.run.js",
+    "demo": "node tests/priorityInbox.demo.js",
+    "test": "node tests/priorityInbox.smoke.js"
+  },
+  "license": "UNLICENSED",
+  "private": true
+}
